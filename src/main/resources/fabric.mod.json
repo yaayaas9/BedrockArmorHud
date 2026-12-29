@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "bedrock-armor-hud",
+  "version": "1.4.0",
+  "name": "Bedrock Armor HUD",
+  "description": "Shows Bedrock players joining through Geyser the armor they are wearing, beside the hotbar. Needs the Bedrock Armor HUD resource pack. Inspired by uku's Armor HUD.",
+  "authors": [
+    "Yousef"
+  ],
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "yousef.armorhud.BedrockArmorHud"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.4",
+    "geyser-fabric": "*",
+    "bedrock-hud-share": ">=1.2.0"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/bedrock-hud-share-1.2.0.jar"
+    }
+  ]
+}
