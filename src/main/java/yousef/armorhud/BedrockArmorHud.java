@@ -39,6 +39,7 @@ public final class BedrockArmorHud implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        BedrockPack.register(LOG);
         CommandRegistrationCallback.EVENT.register((dispatcher, registries, environment) -> dispatcher.register(
             Commands.literal("armorhud")
                 .executes(context -> set(context, off.contains(context.getSource().getPlayerOrException().getUUID())))

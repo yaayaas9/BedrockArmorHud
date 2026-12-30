@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "bedrock-armor-hud",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "name": "Bedrock Armor HUD",
-  "description": "Shows Bedrock players joining through Geyser the armor they are wearing, beside the hotbar. Needs the Bedrock Armor HUD resource pack. Inspired by uku's Armor HUD.",
+  "description": "Shows Bedrock players joining through Geyser the armor they are wearing, beside the hotbar. Inspired by uku's Armor HUD.",
   "authors": [
     "Yousef"
   ],
