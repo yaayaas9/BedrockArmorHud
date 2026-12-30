@@ -2,6 +2,12 @@
 
 Shows Bedrock players the armour they are wearing beside the hotbar, with durability and the enchantment glint. Inspired by uku's Armor HUD.
 
+![Four pieces of armour beside the hotbar, with enchanted boots](screenshots/armor-hud.png)
+
+It moves over when something is in the offhand:
+
+![The armour beside a shield in the offhand slot](screenshots/armor-hud-shield.png)
+
 ## Install
 
 1. Put the jar from [Releases](../../releases) into the server's `mods` folder, next to Fabric API and Geyser-Fabric.
